@@ -1,0 +1,6 @@
+{
+  "name": "Christmas Airlines: Around the World",
+  "description": "Interactive EFL speaking adventure across 8 global Christmas destinations and 24 progressive role-play missions for CEFR levels A1 to B2.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
